@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grid-routing-marl-toy"
+version = "0.1.0"
+description = "Self-contained NumPy MARL (PPO+GAE) and A* hybrid benchmark for 2D constrained multi-net grid routing."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
